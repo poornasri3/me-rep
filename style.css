@@ -1,0 +1,110 @@
+
+
+@keyframes float {
+  0% { transform: translateY(0); opacity: 0.8; }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); opacity: 0.8; }
+}
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #fff7f0;;
+  color: #333;
+}
+
+header {
+  background-color: #ffd1dc;
+  text-align: center;
+  padding: 2rem;
+}
+.typing-text::after {
+  content: "TO MY KANNA❤️🫂 Just a little reminder of how much you truly mean to me ✨";
+  animation: typing 4s steps(40, end), blink 0.7s infinite;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #ff69b4;
+  display: inline-block;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  0%, 100% { border-color: transparent }
+  50% { border-color: #ff69b4 }
+}
+
+
+section {
+  padding: 2rem;
+  margin: 1rem auto;
+  max-width: 800px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.unique-about {
+  background-color: #fff0f5;
+  padding: 1rem;
+  border-left: 5px solid #ff69b4;
+  border-radius: 10px;
+  font-style: italic;
+  color: #444;
+}
+
+h1, h2 {
+  color: #e75480;
+}
+
+.gallery {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 40%;
+  border-radius: 10px;
+  padding: 20px;
+}
+.gallery img{
+    display: flex;
+    gap: 20px;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+ul li {
+  background-color: #ffe3ec;
+  margin: 0.5rem 0;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.scroll-message {
+  background: #fff4fa;
+  padding: 2rem;
+  margin: 2rem auto;
+  border-radius: 12px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+
+.letter {
+  font-style: italic;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #ffd1dc;
+  margin-top: 2rem;
+}
